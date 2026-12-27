@@ -31,6 +31,7 @@ These servers aim to demonstrate MCP features and the TypeScript and Python SDKs
 - **[Memory](https://github.com/modelcontextprotocol/servers/tree/main/src/memory)** - Knowledge graph-based persistent memory system
 - **[Sequential Thinking](https://github.com/modelcontextprotocol/servers/tree/main/src/sequentialthinking)** - Dynamic and reflective problem-solving through thought sequences
 - **[Time](https://github.com/modelcontextprotocol/servers/blob/main/src/time)** - Time and timezone conversion capabilities
+- [IPtorch Patent Search MCP](https://iptorch.com/free-patent-search-connector) - Free remote MCP server for searching 7.2M US and EP mechanical patents and running pay-per-run claim charts.
 
 ## Official Servers
 
